@@ -1,0 +1,5 @@
+Álbum Online — Ester Coutinho 15 anos
+Paleta: azul claro e branco.
+ID do evento no Supabase: ester-coutinho
+Substitua assets/moldura.png pela moldura personalizada.
+Publique os arquivos na raiz do GitHub Pages.
